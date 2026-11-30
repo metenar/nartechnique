@@ -74,8 +74,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <head>
-        <link rel="icon" href="/nar-favicon.svg?v=6" type="image/svg+xml" />
-        <link rel="shortcut icon" href="/nar-favicon.svg?v=6" type="image/svg+xml" />
+        <head>
+          <meta name="impact-site-verification" value="c401fef9-3567-4522-b633-45f54ee139fd" />
+          <link rel="icon" href="/nar-favicon.svg?v=6" type="image/svg+xml" />
+          <link rel="shortcut icon" href="/nar-favicon.svg?v=6" type="image/svg+xml" />
         <script
     type="application/ld+json"
     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
