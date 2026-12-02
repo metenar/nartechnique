@@ -18,13 +18,13 @@ const servicePages: Record<string, { title: string, description: string, content
     ],
     recommended: {
       tiers: [
-        { label: 'Budget', name: 'Mounting Dream Tilting TV Mount (42–70")', note: 'A sturdy, affordable tilt mount that covers most TVs and keeps the profile slim.', url: 'https://www.amazon.com/dp/B00NHS96PW?tag=nartechniqu0f-20' },
-        { label: 'Mid-Range', name: 'Mounting Dream Full-Motion TV Mount (32–65")', note: 'Swivels and tilts for corner setups and glare control — the mount we install most.', url: 'https://www.amazon.com/dp/B00SFSU53G?tag=nartechniqu0f-20' },
+        { label: 'Budget', name: 'Mounting Dream Tilting TV Mount (42–70")', note: 'A sturdy, affordable tilt mount that covers most TVs and keeps the profile slim.', url: 'https://www.amazon.com/dp/B00NHS96PW?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/61rojBqMnUL._AC_SY355_.jpg' },
+        { label: 'Mid-Range', name: 'Mounting Dream Full-Motion TV Mount (32–65")', note: 'Swivels and tilts for corner setups and glare control — the mount we install most.', url: 'https://www.amazon.com/dp/B00SFSU53G?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/61Pd7zj64aL._AC_SX569_.jpg' },
         { label: 'Premium', name: 'Sanus Full-Motion TV Mount (42–90")', note: 'Premium build with smooth motion and a 28-inch extension from the wall.', url: 'https://www.amazon.com/dp/B07T9839ZL?tag=nartechniqu0f-20' },
       ],
       extrasTitle: 'Worth Adding',
       extras: [
-        { name: 'ECHOGEAR In-Wall Cable Management Kit', note: 'Hides power and HDMI cables inside the wall for a clean, floating look — pairs with our in-wall concealment service.', url: 'https://www.amazon.com/dp/B07H9C1176?tag=nartechniqu0f-20' },
+        { name: 'ECHOGEAR In-Wall Cable Management Kit', note: 'Hides power and HDMI cables inside the wall for a clean, floating look — pairs with our in-wall concealment service.', url: 'https://www.amazon.com/dp/B07H9C1176?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/71PBb5DJIGL._AC_UY218_.jpg' },
       ],
     }
   },
@@ -59,15 +59,15 @@ const servicePages: Record<string, { title: string, description: string, content
     ],
     recommended: {
       tiers: [
-        { label: 'Budget', name: 'InSinkErator Badger 5 (1/2 HP)', note: 'A reliable, affordable workhorse for everyday kitchen use.', url: 'https://www.amazon.com/dp/B00004U9JO?tag=nartechniqu0f-20' },
-        { label: 'Mid-Range', name: 'InSinkErator Evolution .75HP (3/4 HP)', note: 'Much quieter than standard models and grinds faster — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0HK8NWR25?tag=nartechniqu0f-20' },
-        { label: 'Premium', name: 'InSinkErator Evolution 1HP (1 HP)', note: 'The quietest, most powerful option — built for heavy family use.', url: 'https://www.amazon.com/dp/B0CDMGLWY1?tag=nartechniqu0f-20' },
+        { label: 'Budget', name: 'InSinkErator Badger 5 (1/2 HP)', note: 'A reliable, affordable workhorse for everyday kitchen use.', url: 'https://www.amazon.com/dp/B00004U9JO?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31O8qA9S62L._SL160_.jpg' },
+        { label: 'Mid-Range', name: 'InSinkErator Evolution .75HP (3/4 HP)', note: 'Much quieter than standard models and grinds faster — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0HK8NWR25?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31LFQmfgZHL._SL500_.jpg' },
+        { label: 'Premium', name: 'InSinkErator Evolution 1HP (1 HP)', note: 'The quietest, most powerful option — built for heavy family use.', url: 'https://www.amazon.com/dp/B0CDMGLWY1?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31ONGFqbbQL._SL500_.jpg' },
       ],
       note: 'For most kitchens, the mid-range option is the sweet spot — quieter than budget models and strong enough for daily use.',
       extrasTitle: 'Worth Adding While We\'re There',
       extras: [
-        { name: 'InSinkErator SinkTop Switch Air Switch Kit', note: 'A countertop push-button switch — run your disposal safely with wet hands, no wall switch needed.', url: 'https://www.amazon.com/dp/B000BQO9XM?tag=nartechniqu0f-20' },
-        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code when a dishwasher drains through the disposal — it keeps dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+        { name: 'InSinkErator SinkTop Switch Air Switch Kit', note: 'A countertop push-button switch — run your disposal safely with wet hands, no wall switch needed.', url: 'https://www.amazon.com/dp/B000BQO9XM?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41gQSIj6YiL.jpg' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code when a dishwasher drains through the disposal — it keeps dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41EEAF08TsL._SL640_.jpg' },
       ],
     }
   },
@@ -79,7 +79,19 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Can you install heavy chandeliers?', a: 'Yes, but very heavy fixtures may require us to install additional support in the ceiling.' },
       { q: 'Do you change light switches too?', a: 'Yes, we can upgrade your switches to dimmers or smart switches as part of the service.' },
       { q: 'How much does light fixture installation cost?', a: 'Light fixture installation in San Mateo starts at $190, final price depends on fixture type, ceiling height, and existing wiring.' }
-    ]
+    ],
+    recommended: {
+      heading: 'Worth Adding: A Better Switch',
+      intro: 'While your new fixture is going in, upgrading the switch is quick and inexpensive — these are the two upgrades customers ask for most.',
+      extrasGroups: [
+        {
+          items: [
+            { name: 'Lutron Maestro LED+ Dimmer Switch', note: 'Smooth, flicker-free dimming for LED bulbs — no neutral wire required.', url: 'https://www.amazon.com/dp/B008X3CHM0?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41hY5EjU25L._SL500_.jpg' },
+            { name: 'Kasa Smart Wi-Fi Light Switch (HS200)', note: 'Control your lights from your phone or with Alexa and Google Home — needs a neutral wire in the switch box.', url: 'https://www.amazon.com/dp/B01EZV35QU?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/611JGGx4DPL._SL1500_.jpg' },
+          ],
+        },
+      ],
+    }
   },
   'toilet-installation-san-mateo': {
     title: 'Toilet Installation & Replacement in San Mateo',
@@ -89,7 +101,16 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Do you dispose of the old toilet?', a: 'Yes, we offer haul-away services for your old toilet.' },
       { q: 'What if the floor underneath is damaged?', a: 'If we discover water damage to the subfloor, we will discuss the best repair options with you before proceeding.' },
        { q: 'How much does toilet replacement cost?', a: 'Toilet replacement in San Mateo starts at $230, final price depends on toilet model and plumbing condition.'}
-    ]
+    ],
+    recommended: {
+      intro: 'Replacing your toilet is also the perfect time to upgrade to a bidet. These are the options our customers choose most, by budget.',
+      tiers: [
+        { label: 'Budget', name: 'LUXE Bidet NEO 120 Attachment', note: 'A simple non-electric bidet attachment — no power needed, it installs under your existing toilet seat.', url: 'https://www.amazon.com/dp/B00JG2DETM?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/61efKHI7IRL._AC_SL1500_.jpg' },
+        { label: 'Mid-Range', name: 'SmartBidet SB-1000 Electric Bidet Seat', note: 'Heated seat, warm water and a remote control — the most popular full-featured upgrade we see.', url: 'https://www.amazon.com/dp/B0128T2HQK?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/61XRAsit1IL._AC_SL1500_.jpg' },
+        { label: 'Premium', name: 'TOTO WASHLET C2', note: 'The premium standard — self-cleaning wand and a premist rinse for a cleaner bowl.', url: 'https://www.amazon.com/dp/B08S4646QQ?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51AGHoHGNfL.jpg' },
+      ],
+      note: 'Electric bidet seats need a nearby GFCI outlet. If your bathroom does not have one by the toilet, ask us about your options when booking.',
+    }
   },
   'appliance-installation-san-mateo': {
     title: 'Appliance Installation in San Mateo',
@@ -103,7 +124,7 @@ const servicePages: Record<string, { title: string, description: string, content
     ],
     recommended: {
       tiers: [
-        { label: 'Budget', name: 'Samsung DW80CG4021SR Dishwasher', note: 'A dependable everyday dishwasher at an entry-level price.', url: 'https://www.amazon.com/dp/B0CGKWPSZY?tag=nartechniqu0f-20' },
+        { label: 'Budget', name: 'Samsung DW80CG4021SR Dishwasher', note: 'A dependable everyday dishwasher at an entry-level price.', url: 'https://www.amazon.com/dp/B0CGKWPSZY?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/4175Vr3qLKL._AC_SX342_.jpg' },
         { label: 'Mid-Range', name: 'Bosch 300 Series Dishwasher (SHE53B75UC)', note: 'Quiet 46 dBA operation with a third rack — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0BT5SJB1F?tag=nartechniqu0f-20' },
         { label: 'Premium', name: 'Bosch 800 Series Dishwasher (SHX78CM5N)', note: 'Near-silent 42 dBA with CrystalDry — dishes come out spotless and dry.', url: 'https://www.amazon.com/dp/B0BT5MT8KV?tag=nartechniqu0f-20' },
       ],
@@ -112,8 +133,20 @@ const servicePages: Record<string, { title: string, description: string, content
       extrasIntro: 'Most new dishwashers don\'t include a power cord or a water supply line, and California plumbing code requires an air gap. Replacing these inexpensive parts during installation protects your machine — and your kitchen — from leaks and backflow.',
       extras: [
         { name: 'Appliance Pros Universal Dishwasher Power Cord Kit', note: 'Most dishwashers ship without a power cord — this kit includes the cord plus a 6 ft stainless supply hose.', url: 'https://www.amazon.com/dp/B07PX3ZLTQ?tag=nartechniqu0f-20' },
-        { name: 'Eastman Braided Stainless Dishwasher Supply Line Kit (6 ft)', note: 'Old supply lines are a common source of leaks. A new braided stainless line is cheap insurance.', url: 'https://www.amazon.com/dp/B00153CN8I?tag=nartechniqu0f-20' },
-        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code — it prevents dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+        { name: 'Eastman Braided Stainless Dishwasher Supply Line Kit (6 ft)', note: 'Old supply lines are a common source of leaks. A new braided stainless line is cheap insurance.', url: 'https://www.amazon.com/dp/B00153CN8I?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51wXfV63EtL.jpg' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code — it prevents dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41EEAF08TsL._SL640_.jpg' },
+      ],
+      extrasGroups: [
+        {
+          title: 'Washer & Dryer Installation Essentials',
+          intro: 'Washers and dryers don\'t include cords, hoses or connectors either. Replacing these inexpensive parts at installation time prevents the most common laundry-room leaks.',
+          items: [
+            { name: 'Whirlpool PT600L Dryer Power Cord (4-Prong, 6 ft)', note: 'Most dryers ship without a power cord. This is the genuine Whirlpool 4-prong cord for modern 14-30 outlets — older homes with 3-slot outlets need the 3-prong version instead.', url: 'https://www.amazon.com/dp/B001AAEGCC?tag=nartechniqu0f-20', image: 'https://images-na.ssl-images-amazon.com/images/I/51WtXKOxW0L.jpg' },
+            { name: 'BrassCraft Gas Dryer Connector (5/8 in x 48 in)', note: 'For gas dryers: a new flexible gas connector with an excess-flow safety valve. Old gas connectors should never be reused.', url: 'https://www.amazon.com/dp/B000EYHG6S?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/61qvGBJvRxL._AC_SL128_.jpg' },
+            { name: 'Eastman Braided Stainless Washer Hoses (5 ft, Pair)', note: 'Rubber hoses age, bulge and burst. Braided stainless hoses with 90-degree elbows are cheap insurance against a flooded laundry room.', url: 'https://www.amazon.com/dp/B00838JBWO?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51Vy1wAfXZL._SL500_.jpg' },
+            { name: 'Kelaro Steam Dryer Installation Kit', note: 'For steam dryers: the brass Y-connector and hoses that feed water to the dryer, all in one kit.', url: 'https://www.amazon.com/dp/B0749PS9ZH?tag=nartechniqu0f-20' },
+          ],
+        },
       ],
     }
   },
@@ -136,7 +169,15 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Can you hang heavy mirrors on drywall?', a: 'Yes, we use specialized heavy-duty anchors designed specifically to hold substantial weight safely in drywall, even without a stud.' },
       { q: 'Do you design gallery walls?', a: 'While we don\'t provide interior design services, if you lay out the arrangement you want, we will measure, level, and hang them perfectly to your specifications.' },
       { q: 'How much does art installation cost?', a: 'Art installation starts at $90 per hour, final price depends on size, weight, and wall type.'}
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'Stepcool 225-Piece Picture Hanging Kit', note: 'Everything for everyday frames in one box — hooks, nails, hanging wire and D-rings.', url: 'https://www.amazon.com/dp/B07MSKMDN2?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51HYs3pKfaL.jpg' },
+        { label: 'Mid-Range', name: 'Hangman French Cleat 18 in', note: 'The professional way to hang heavy mirrors and large art — perfectly level, secure, and still removable.', url: 'https://www.amazon.com/dp/B000VWCY6A?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31o420SzQhL.jpg' },
+        { label: 'Premium', name: 'STAS Cliprail Pro Gallery Hanging System', note: 'A discreet rail system for gallery walls — move and re-level pieces anytime without drilling new holes.', url: 'https://www.amazon.com/dp/B00YQDMOUQ?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51Ogm24bcNL._AC_SX569_.jpg' },
+      ],
+      note: 'Heavy mirrors and oversized pieces need hardware matched to your wall type — when in doubt, ask us before ordering.',
+    }
   },
   'water-treatment-installation-san-mateo': {
     title: 'Water Treatment System Installation in San Mateo',
@@ -150,9 +191,9 @@ const servicePages: Record<string, { title: string, description: string, content
     ],
     recommended: {
       tiers: [
-        { label: 'Budget', name: 'Waterdrop G3P600 Reverse Osmosis System', note: 'Tankless 600 GPD RO — the model we install most often.', url: 'https://www.amazon.com/dp/B07P1XFYJP?tag=nartechniqu0f-20' },
-        { label: 'Mid-Range', name: 'Waterdrop G3P800 Reverse Osmosis System', note: 'Faster 800 GPD flow with a better pure-to-drain ratio.', url: 'https://www.amazon.com/dp/B0987FCQQW?tag=nartechniqu0f-20' },
-        { label: 'Premium', name: 'Waterdrop X12 Reverse Osmosis System', note: '1200 GPD with alkaline remineralization and a stainless steel smart faucet.', url: 'https://www.amazon.com/dp/B0C7GFMP8Z?tag=nartechniqu0f-20' },
+        { label: 'Budget', name: 'Waterdrop G3P600 Reverse Osmosis System', note: 'Tankless 600 GPD RO — the model we install most often.', url: 'https://www.amazon.com/dp/B07P1XFYJP?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/414uNf9apWL.jpg' },
+        { label: 'Mid-Range', name: 'Waterdrop G3P800 Reverse Osmosis System', note: 'Faster 800 GPD flow with a better pure-to-drain ratio.', url: 'https://www.amazon.com/dp/B0987FCQQW?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41km7XborTL.jpg' },
+        { label: 'Premium', name: 'Waterdrop X12 Reverse Osmosis System', note: '1200 GPD with alkaline remineralization and a stainless steel smart faucet.', url: 'https://www.amazon.com/dp/B0C7GFMP8Z?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/313i5RxCVhL.jpg' },
       ],
       note: 'If your countertop needs a new faucet hole drilled, mention it when booking — drilling is priced separately.',
     }
@@ -260,15 +301,15 @@ const servicePages: Record<string, { title: string, description: string, content
     ],
     recommended: {
       tiers: [
-        { label: 'Budget', name: 'InSinkErator Badger 5 (1/2 HP)', note: 'A reliable, affordable workhorse for everyday kitchen use.', url: 'https://www.amazon.com/dp/B00004U9JO?tag=nartechniqu0f-20' },
-        { label: 'Mid-Range', name: 'InSinkErator Evolution .75HP (3/4 HP)', note: 'Much quieter than standard models and grinds faster — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0HK8NWR25?tag=nartechniqu0f-20' },
-        { label: 'Premium', name: 'InSinkErator Evolution 1HP (1 HP)', note: 'The quietest, most powerful option — built for heavy family use.', url: 'https://www.amazon.com/dp/B0CDMGLWY1?tag=nartechniqu0f-20' },
+        { label: 'Budget', name: 'InSinkErator Badger 5 (1/2 HP)', note: 'A reliable, affordable workhorse for everyday kitchen use.', url: 'https://www.amazon.com/dp/B00004U9JO?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31O8qA9S62L._SL160_.jpg' },
+        { label: 'Mid-Range', name: 'InSinkErator Evolution .75HP (3/4 HP)', note: 'Much quieter than standard models and grinds faster — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0HK8NWR25?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31LFQmfgZHL._SL500_.jpg' },
+        { label: 'Premium', name: 'InSinkErator Evolution 1HP (1 HP)', note: 'The quietest, most powerful option — built for heavy family use.', url: 'https://www.amazon.com/dp/B0CDMGLWY1?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/31ONGFqbbQL._SL500_.jpg' },
       ],
       note: 'For most kitchens, the mid-range option is the sweet spot — quieter than budget models and strong enough for daily use.',
       extrasTitle: 'Worth Adding While We\'re There',
       extras: [
-        { name: 'InSinkErator SinkTop Switch Air Switch Kit', note: 'A countertop push-button switch — run your disposal safely with wet hands, no wall switch needed.', url: 'https://www.amazon.com/dp/B000BQO9XM?tag=nartechniqu0f-20' },
-        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code when a dishwasher drains through the disposal — it keeps dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+        { name: 'InSinkErator SinkTop Switch Air Switch Kit', note: 'A countertop push-button switch — run your disposal safely with wet hands, no wall switch needed.', url: 'https://www.amazon.com/dp/B000BQO9XM?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41gQSIj6YiL.jpg' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code when a dishwasher drains through the disposal — it keeps dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41EEAF08TsL._SL640_.jpg' },
       ],
     }
   },
@@ -305,7 +346,7 @@ const servicePages: Record<string, { title: string, description: string, content
     ],
     recommended: {
       tiers: [
-        { label: 'Budget', name: 'Samsung DW80CG4021SR Dishwasher', note: 'A dependable everyday dishwasher at an entry-level price.', url: 'https://www.amazon.com/dp/B0CGKWPSZY?tag=nartechniqu0f-20' },
+        { label: 'Budget', name: 'Samsung DW80CG4021SR Dishwasher', note: 'A dependable everyday dishwasher at an entry-level price.', url: 'https://www.amazon.com/dp/B0CGKWPSZY?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/4175Vr3qLKL._AC_SX342_.jpg' },
         { label: 'Mid-Range', name: 'Bosch 300 Series Dishwasher (SHE53B75UC)', note: 'Quiet 46 dBA operation with a third rack — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0BT5SJB1F?tag=nartechniqu0f-20' },
         { label: 'Premium', name: 'Bosch 800 Series Dishwasher (SHX78CM5N)', note: 'Near-silent 42 dBA with CrystalDry — dishes come out spotless and dry.', url: 'https://www.amazon.com/dp/B0BT5MT8KV?tag=nartechniqu0f-20' },
       ],
@@ -314,8 +355,20 @@ const servicePages: Record<string, { title: string, description: string, content
       extrasIntro: 'Most new dishwashers don\'t include a power cord or a water supply line, and California plumbing code requires an air gap. Replacing these inexpensive parts during installation protects your machine — and your kitchen — from leaks and backflow.',
       extras: [
         { name: 'Appliance Pros Universal Dishwasher Power Cord Kit', note: 'Most dishwashers ship without a power cord — this kit includes the cord plus a 6 ft stainless supply hose.', url: 'https://www.amazon.com/dp/B07PX3ZLTQ?tag=nartechniqu0f-20' },
-        { name: 'Eastman Braided Stainless Dishwasher Supply Line Kit (6 ft)', note: 'Old supply lines are a common source of leaks. A new braided stainless line is cheap insurance.', url: 'https://www.amazon.com/dp/B00153CN8I?tag=nartechniqu0f-20' },
-        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code — it prevents dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+        { name: 'Eastman Braided Stainless Dishwasher Supply Line Kit (6 ft)', note: 'Old supply lines are a common source of leaks. A new braided stainless line is cheap insurance.', url: 'https://www.amazon.com/dp/B00153CN8I?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51wXfV63EtL.jpg' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code — it prevents dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/41EEAF08TsL._SL640_.jpg' },
+      ],
+      extrasGroups: [
+        {
+          title: 'Washer & Dryer Installation Essentials',
+          intro: 'Washers and dryers don\'t include cords, hoses or connectors either. Replacing these inexpensive parts at installation time prevents the most common laundry-room leaks.',
+          items: [
+            { name: 'Whirlpool PT600L Dryer Power Cord (4-Prong, 6 ft)', note: 'Most dryers ship without a power cord. This is the genuine Whirlpool 4-prong cord for modern 14-30 outlets — older homes with 3-slot outlets need the 3-prong version instead.', url: 'https://www.amazon.com/dp/B001AAEGCC?tag=nartechniqu0f-20', image: 'https://images-na.ssl-images-amazon.com/images/I/51WtXKOxW0L.jpg' },
+            { name: 'BrassCraft Gas Dryer Connector (5/8 in x 48 in)', note: 'For gas dryers: a new flexible gas connector with an excess-flow safety valve. Old gas connectors should never be reused.', url: 'https://www.amazon.com/dp/B000EYHG6S?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/61qvGBJvRxL._AC_SL128_.jpg' },
+            { name: 'Eastman Braided Stainless Washer Hoses (5 ft, Pair)', note: 'Rubber hoses age, bulge and burst. Braided stainless hoses with 90-degree elbows are cheap insurance against a flooded laundry room.', url: 'https://www.amazon.com/dp/B00838JBWO?tag=nartechniqu0f-20', image: 'https://m.media-amazon.com/images/I/51Vy1wAfXZL._SL500_.jpg' },
+            { name: 'Kelaro Steam Dryer Installation Kit', note: 'For steam dryers: the brass Y-connector and hoses that feed water to the dryer, all in one kit.', url: 'https://www.amazon.com/dp/B0749PS9ZH?tag=nartechniqu0f-20' },
+          ],
+        },
       ],
     }
   }
