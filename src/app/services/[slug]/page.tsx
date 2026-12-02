@@ -1,10 +1,11 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Button } from '@/components/Button/Button';
+import { RecommendedProducts, RecommendedData } from '@/components/RecommendedProducts/RecommendedProducts';
 import styles from './page.module.css';
 
 // SEO Pages Configuration
-const servicePages: Record<string, { title: string, description: string, content: string, servicesList?: string[], areasServed?: string[], faqs: { q: string, a: string }[] }> = {
+const servicePages: Record<string, { title: string, description: string, content: string, servicesList?: string[], areasServed?: string[], recommended?: RecommendedData, faqs: { q: string, a: string }[] }> = {
   'tv-mounting-san-mateo': {
     title: 'Professional TV Mounting in San Mateo',
     description: 'Expert TV wall mounting services in San Mateo and the Bay Area. Wire concealment, perfectly level, and safe installation. Call for a free quote.',
@@ -14,7 +15,18 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Can you hide the wires inside the wall?', a: 'Yes, we offer professional wire concealment services to give your setup a clean, floating appearance.' },
       { q: 'How much does TV mounting cost?', a: 'TV mounting starts at $190. TV mounting with in-wall cable concealment starts at $250.' }
 
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'Mounting Dream Tilting TV Mount (42–70")', note: 'A sturdy, affordable tilt mount that covers most TVs and keeps the profile slim.', url: 'https://www.amazon.com/dp/B00NHS96PW?tag=nartechniqu0f-20' },
+        { label: 'Mid-Range', name: 'Mounting Dream Full-Motion TV Mount (32–65")', note: 'Swivels and tilts for corner setups and glare control — the mount we install most.', url: 'https://www.amazon.com/dp/B00SFSU53G?tag=nartechniqu0f-20' },
+        { label: 'Premium', name: 'Sanus Full-Motion TV Mount (42–90")', note: 'Premium build with smooth motion and a 28-inch extension from the wall.', url: 'https://www.amazon.com/dp/B07T9839ZL?tag=nartechniqu0f-20' },
+      ],
+      extrasTitle: 'Worth Adding',
+      extras: [
+        { name: 'ECHOGEAR In-Wall Cable Management Kit', note: 'Hides power and HDMI cables inside the wall for a clean, floating look — pairs with our in-wall concealment service.', url: 'https://www.amazon.com/dp/B07H9C1176?tag=nartechniqu0f-20' },
+      ],
+    }
   },
   'ceiling-fan-installation-san-mateo': {
     title: 'Ceiling Fan Installation in San Mateo',
@@ -44,7 +56,20 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Do you haul away the old disposal?', a: 'Yes, we can haul away and dispose of the old unit for your convenience.' },
       { q: 'How long does installation take?', a: 'A standard garbage disposal replacement typically takes about 1-2 hours.' },
       { q: 'How much does garbage disposal installation cost?', a: 'Garbage disposal replacement starts at $150. The final price depends on the disposal model and the condition of the existing plumbing and mounting assembly.' }
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'InSinkErator Badger 5 (1/2 HP)', note: 'A reliable, affordable workhorse for everyday kitchen use.', url: 'https://www.amazon.com/dp/B00004U9JO?tag=nartechniqu0f-20' },
+        { label: 'Mid-Range', name: 'InSinkErator Evolution .75HP (3/4 HP)', note: 'Much quieter than standard models and grinds faster — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0HK8NWR25?tag=nartechniqu0f-20' },
+        { label: 'Premium', name: 'InSinkErator Evolution 1HP (1 HP)', note: 'The quietest, most powerful option — built for heavy family use.', url: 'https://www.amazon.com/dp/B0CDMGLWY1?tag=nartechniqu0f-20' },
+      ],
+      note: 'For most kitchens, the mid-range option is the sweet spot — quieter than budget models and strong enough for daily use.',
+      extrasTitle: 'Worth Adding While We\'re There',
+      extras: [
+        { name: 'InSinkErator SinkTop Switch Air Switch Kit', note: 'A countertop push-button switch — run your disposal safely with wet hands, no wall switch needed.', url: 'https://www.amazon.com/dp/B000BQO9XM?tag=nartechniqu0f-20' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code when a dishwasher drains through the disposal — it keeps dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+      ],
+    }
   },
   'light-fixture-installation-san-mateo': {
     title: 'Light Fixture Installation in San Mateo',
@@ -75,7 +100,22 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Do you pick up the appliance from the store?', a: 'No, we require the appliance to be delivered to your home prior to our installation appointment.' },
       { q: 'How much does appliance installation cost?', a: 'Dishwasher installation starts at $190. Washer & dryer installation (pair) starts at $350. Over-the-range microwave installation starts at $210.' }
 
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'Samsung DW80CG4021SR Dishwasher', note: 'A dependable everyday dishwasher at an entry-level price.', url: 'https://www.amazon.com/dp/B0CGKWPSZY?tag=nartechniqu0f-20' },
+        { label: 'Mid-Range', name: 'Bosch 300 Series Dishwasher (SHE53B75UC)', note: 'Quiet 46 dBA operation with a third rack — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0BT5SJB1F?tag=nartechniqu0f-20' },
+        { label: 'Premium', name: 'Bosch 800 Series Dishwasher (SHX78CM5N)', note: 'Near-silent 42 dBA with CrystalDry — dishes come out spotless and dry.', url: 'https://www.amazon.com/dp/B0BT5MT8KV?tag=nartechniqu0f-20' },
+      ],
+      note: 'Measure your opening first — most dishwashers are 24 inches wide, but heights vary.',
+      extrasTitle: 'Protect Your New Dishwasher — Installation Essentials',
+      extrasIntro: 'Most new dishwashers don\'t include a power cord or a water supply line, and California plumbing code requires an air gap. Replacing these inexpensive parts during installation protects your machine — and your kitchen — from leaks and backflow.',
+      extras: [
+        { name: 'Appliance Pros Universal Dishwasher Power Cord Kit', note: 'Most dishwashers ship without a power cord — this kit includes the cord plus a 6 ft stainless supply hose.', url: 'https://www.amazon.com/dp/B07PX3ZLTQ?tag=nartechniqu0f-20' },
+        { name: 'Eastman Braided Stainless Dishwasher Supply Line Kit (6 ft)', note: 'Old supply lines are a common source of leaks. A new braided stainless line is cheap insurance.', url: 'https://www.amazon.com/dp/B00153CN8I?tag=nartechniqu0f-20' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code — it prevents dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+      ],
+    }
   },
   'furniture-assembly-san-mateo': {
     title: 'Furniture Assembly in San Mateo',
@@ -107,7 +147,15 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Can you replace my old water filter system?', a: 'Absolutely. We can cleanly remove your old system, dispose of it, and install a brand new modern water treatment system.' },
       { q: 'How much does water filter installation cost?', a: 'Water filter installation starts at $190. If the countertop needs to be drilled for the faucet, installation starts at $220.' }
 
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'Waterdrop G3P600 Reverse Osmosis System', note: 'Tankless 600 GPD RO — the model we install most often.', url: 'https://www.amazon.com/dp/B07P1XFYJP?tag=nartechniqu0f-20' },
+        { label: 'Mid-Range', name: 'Waterdrop G3P800 Reverse Osmosis System', note: 'Faster 800 GPD flow with a better pure-to-drain ratio.', url: 'https://www.amazon.com/dp/B0987FCQQW?tag=nartechniqu0f-20' },
+        { label: 'Premium', name: 'Waterdrop X12 Reverse Osmosis System', note: '1200 GPD with alkaline remineralization and a stainless steel smart faucet.', url: 'https://www.amazon.com/dp/B0C7GFMP8Z?tag=nartechniqu0f-20' },
+      ],
+      note: 'If your countertop needs a new faucet hole drilled, mention it when booking — drilling is priced separately.',
+    }
   },
   'window-ac-installation-san-mateo': {
     title: 'Window / Portable AC Installation in San Mateo',
@@ -209,7 +257,20 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Do I need to purchase the garbage disposal myself?', a: 'You can provide the unit you want installed. Please share its make and model when requesting a quote.' },
       { q: 'How long does installation take?', a: 'Many straightforward replacement jobs can be completed in one visit. Additional plumbing or electrical work may require more time.' },
       { q: 'Can you install a garbage disposal in a new kitchen sink?', a: 'Yes, provided the sink, mounting assembly, drain configuration and electrical supply are compatible.' }
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'InSinkErator Badger 5 (1/2 HP)', note: 'A reliable, affordable workhorse for everyday kitchen use.', url: 'https://www.amazon.com/dp/B00004U9JO?tag=nartechniqu0f-20' },
+        { label: 'Mid-Range', name: 'InSinkErator Evolution .75HP (3/4 HP)', note: 'Much quieter than standard models and grinds faster — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0HK8NWR25?tag=nartechniqu0f-20' },
+        { label: 'Premium', name: 'InSinkErator Evolution 1HP (1 HP)', note: 'The quietest, most powerful option — built for heavy family use.', url: 'https://www.amazon.com/dp/B0CDMGLWY1?tag=nartechniqu0f-20' },
+      ],
+      note: 'For most kitchens, the mid-range option is the sweet spot — quieter than budget models and strong enough for daily use.',
+      extrasTitle: 'Worth Adding While We\'re There',
+      extras: [
+        { name: 'InSinkErator SinkTop Switch Air Switch Kit', note: 'A countertop push-button switch — run your disposal safely with wet hands, no wall switch needed.', url: 'https://www.amazon.com/dp/B000BQO9XM?tag=nartechniqu0f-20' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code when a dishwasher drains through the disposal — it keeps dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+      ],
+    }
   },
   'appliance-installation-burlingame': {
     title: 'Professional Appliance Installation in Burlingame & San Mateo',
@@ -241,7 +302,22 @@ const servicePages: Record<string, { title: string, description: string, content
       { q: 'Do you remove old appliances?', a: 'Removal can be included depending on the appliance, access and project requirements. Please mention this when requesting a quote.' },
       { q: 'How much does appliance installation cost?', a: 'Dishwasher installation starts at $190. Washer & dryer installation (pair) starts at $350. Over-the-range microwave installation starts at $210. Final pricing depends on installation complexity and existing connections.' }
 
-    ]
+    ],
+    recommended: {
+      tiers: [
+        { label: 'Budget', name: 'Samsung DW80CG4021SR Dishwasher', note: 'A dependable everyday dishwasher at an entry-level price.', url: 'https://www.amazon.com/dp/B0CGKWPSZY?tag=nartechniqu0f-20' },
+        { label: 'Mid-Range', name: 'Bosch 300 Series Dishwasher (SHE53B75UC)', note: 'Quiet 46 dBA operation with a third rack — the sweet spot for most kitchens.', url: 'https://www.amazon.com/dp/B0BT5SJB1F?tag=nartechniqu0f-20' },
+        { label: 'Premium', name: 'Bosch 800 Series Dishwasher (SHX78CM5N)', note: 'Near-silent 42 dBA with CrystalDry — dishes come out spotless and dry.', url: 'https://www.amazon.com/dp/B0BT5MT8KV?tag=nartechniqu0f-20' },
+      ],
+      note: 'Measure your opening first — most dishwashers are 24 inches wide, but heights vary.',
+      extrasTitle: 'Protect Your New Dishwasher — Installation Essentials',
+      extrasIntro: 'Most new dishwashers don\'t include a power cord or a water supply line, and California plumbing code requires an air gap. Replacing these inexpensive parts during installation protects your machine — and your kitchen — from leaks and backflow.',
+      extras: [
+        { name: 'Appliance Pros Universal Dishwasher Power Cord Kit', note: 'Most dishwashers ship without a power cord — this kit includes the cord plus a 6 ft stainless supply hose.', url: 'https://www.amazon.com/dp/B07PX3ZLTQ?tag=nartechniqu0f-20' },
+        { name: 'Eastman Braided Stainless Dishwasher Supply Line Kit (6 ft)', note: 'Old supply lines are a common source of leaks. A new braided stainless line is cheap insurance.', url: 'https://www.amazon.com/dp/B00153CN8I?tag=nartechniqu0f-20' },
+        { name: 'KRAUS Dishwasher Air Gap Kit', note: 'Required by California plumbing code — it prevents dirty drain water from flowing back into your dishwasher.', url: 'https://www.amazon.com/dp/B08DG6YS42?tag=nartechniqu0f-20' },
+      ],
+    }
   }
 };
 
@@ -307,6 +383,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           {!page.servicesList && (
             <p>At Nar Technique, we understand that inviting someone into your home requires trust. That&apos;s why we prioritize cleanliness, clear communication, and impeccable attention to detail on every single job. We serve San Mateo and the broader Bay Area with premium handyman services designed to make your life easier.</p>
           )}
+
+          {page.recommended && <RecommendedProducts data={page.recommended} />}
 
           <div className={styles.faqSection}>
             <h2>Frequently Asked Questions</h2>
