@@ -4,6 +4,25 @@ import { Button } from '@/components/Button/Button';
 import { RecommendedProducts, RecommendedData } from '@/components/RecommendedProducts/RecommendedProducts';
 import styles from './page.module.css';
 
+// Starting-price line shown under the H1 (services without a fixed
+// starting price are omitted rather than given an invented number)
+const startingPrices: Record<string, string> = {
+  'tv-mounting-san-mateo': 'TV mounting starts at $190',
+  'ceiling-fan-installation-san-mateo': 'Ceiling fan installation starts at $190',
+  'ceiling-fan-installation-burlingame': 'Ceiling fan installation starts at $190',
+  'faucet-replacement-san-mateo': 'Faucet replacement starts at $190',
+  'garbage-disposal-installation-san-mateo': 'Garbage disposal installation starts at $150',
+  'garbage-disposal-installation-burlingame': 'Garbage disposal installation starts at $150',
+  'light-fixture-installation-san-mateo': 'Light fixture installation starts at $190',
+  'toilet-installation-san-mateo': 'Toilet installation starts at $230',
+  'appliance-installation-san-mateo': 'Appliance installation starts at $190',
+  'appliance-installation-burlingame': 'Appliance installation starts at $190',
+  'furniture-assembly-san-mateo': 'Furniture assembly from $80/hr',
+  'art-installation-san-mateo': 'Art & mirror installation from $90/hr',
+  'water-treatment-installation-san-mateo': 'Water filter installation starts at $190',
+  'window-ac-installation-san-mateo': 'Window AC installation starts at $230',
+};
+
 // SEO Pages Configuration
 const servicePages: Record<string, { title: string, description: string, content: string, servicesList?: string[], areasServed?: string[], recommended?: RecommendedData, faqs: { q: string, a: string }[] }> = {
   'tv-mounting-san-mateo': {
@@ -404,6 +423,18 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div className={styles.header}>
         <h1 className={styles.title}>{page.title}</h1>
         <p className={styles.subtitle}>{page.description}</p>
+        {startingPrices[resolvedParams.slug] && (
+          <p className={styles.priceLine}>{startingPrices[resolvedParams.slug]}</p>
+        )}
+        <div className={styles.trustStrip}>
+          <span className={styles.trustPart}>
+            <span className={styles.trustStars} aria-hidden="true">★★★★★</span>
+            <span>5.0 on Thumbtack · 500+ reviews ·</span>
+          </span>
+          <span className={styles.trustPart}>
+            <span>700+ completed jobs</span>
+          </span>
+        </div>
       </div>
 
       <div className={styles.content}>

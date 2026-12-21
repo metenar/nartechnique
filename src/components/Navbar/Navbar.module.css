@@ -50,6 +50,11 @@
   color: var(--color-primary);
 }
 
+/* Call button kept visible on mobile, outside the hamburger menu */
+.mobileCall {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .navLinks {
     display: none;
@@ -70,5 +75,22 @@
 
   .mobileMenuBtn {
     display: block;
+  }
+
+  .mobileCall {
+    display: inline-flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 1rem;
+    padding: 0.55rem 1.1rem;
+    background-color: var(--color-secondary);
+    color: #fff;
+    font-weight: 700;
+    border-radius: var(--radius-full);
+  }
+
+  .mobileCall:hover {
+    color: #fff;
+    background-color: var(--color-secondary-hover);
   }
 }

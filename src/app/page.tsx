@@ -33,11 +33,6 @@ export default async function Home() {
 
   return (
     <>
-      {/* Sticky Mobile Call CTA */}
-      <a href="tel:6507409472" className={styles.stickyMobileCall}>
-        Call Now: (650) 740-9472
-      </a>
-
       {/* Hero Section */}
       <section className={styles.hero}>
         <div className={styles.heroContent}>
@@ -47,7 +42,7 @@ export default async function Home() {
           </p>
           <div className={styles.heroButtons}>
             <Button href="tel:6507409472" size="large">Call Now</Button>
-            <Button href="tel:6507409472" variant="outline" size="large">Get Free Estimate</Button>
+            <Button href="#quote" variant="outline" size="large">Get Free Estimate</Button>
             <Button href="sms:6507409472" variant="secondary" size="large">Text Photos for Quote</Button>
           </div>
           {/* <div className={styles.trustIndicators}>
@@ -59,10 +54,10 @@ export default async function Home() {
           <div className={styles.reviewStrip}>
             <span className={styles.reviewPart}>
               <span className={styles.reviewStars} aria-hidden="true">★★★★★</span>
-              <span>5.0 on Thumbtack · 428 reviews ·</span>
+              <span>5.0 on Thumbtack · 500+ reviews ·</span>
             </span>
             <span className={styles.reviewPart}>
-              <span>600+ completed jobs</span>
+              <span>700+ completed jobs</span>
             </span>
           </div>
         </div>
@@ -89,36 +84,42 @@ export default async function Home() {
             description="Professional TV wall mounting with wire concealment. Safe, secure, and perfectly level."
             icon="📺"
             href="/services/tv-mounting-san-mateo"
+            price="Starts at $190"
           />
           <ServiceCard
             title="Appliance Installation"
             description="Expert installation for washers, dryers, dishwashers, and built-in microwaves."
             icon="🔌"
             href="/services/appliance-installation-san-mateo"
+            price="Starts at $190"
           />
           <ServiceCard
             title="Faucet Replacement"
             description="Quick and clean replacement of bathroom and kitchen fixtures without the plumbing premium."
             icon="🚰"
             href="/services/faucet-replacement-san-mateo"
+            price="Starts at $190"
           />
           <ServiceCard
             title="Light Fixture Installation"
             description="Safe installation of chandeliers, pendant lights. "
             icon="💡"
             href="/services/light-fixture-installation-san-mateo"
+            price="Starts at $190"
           />
           <ServiceCard
             title="Furniture Assembly"
             description="Fast and correct assembly for IKEA, Wayfair, and custom furniture pieces."
             icon="🪑"
             href="/services/furniture-assembly-san-mateo"
+            price="From $80/hr"
           />
           <ServiceCard
             title="Art & Mirror Installation"
             description="Professional picture hanging, heavy mirror mounting, and perfectly leveled gallery walls."
             icon="🖼️"
             href="/services/art-installation-san-mateo"
+            price="From $90/hr"
           />
           <ServiceCard
             title="Smart Home Setup"
@@ -131,30 +132,35 @@ export default async function Home() {
             description="Professional installation or replacement of under-sink water filters and RO units."
             icon="💧"
             href="/services/water-treatment-installation-san-mateo"
+            price="Starts at $190"
           />
           <ServiceCard
             title="Window / Portable AC Install"
             description="Secure, perfectly sealed, and leveled installation for window and portable air conditioning units."
             icon="❄️"
             href="/services/window-ac-installation-san-mateo"
+            price="Starts at $230"
           />
           <ServiceCard
             title="Ceiling Fan Installation"
             description="Professional ceiling fan installation and replacement in Burlingame, San Mateo and nearby Bay Area communities."
             icon="🌀"
             href="/services/ceiling-fan-installation-san-mateo"
+            price="Starts at $190"
           />
           <ServiceCard
             title="Garbage Disposal Installation"
             description="New installation or replacement of garbage disposal units. Proper fit, secure connections, and leak checks."
             icon="🔧"
             href="/services/garbage-disposal-installation-san-mateo"
+            price="Starts at $150"
           />
           <ServiceCard
             title="Toilet Installation & Replacement"
             description="Professional toilet replacement in San Mateo and nearby communities. Clean, reliable, and perfectly sealed."
             icon="🚽"
             href="/services/toilet-installation-san-mateo"
+            price="Starts at $230"
           />
         </div>
       </section>

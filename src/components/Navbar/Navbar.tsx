@@ -23,6 +23,10 @@ export const Navbar = () => {
         <Button href="tel:6507409472" variant="primary">Call: (650) 740-9472</Button>
       </nav>
 
+      <a href="tel:+16507409472" className={styles.mobileCall}>
+        Call
+      </a>
+
       <button
         className={styles.mobileMenuBtn}
         onClick={() => setIsMenuOpen(!isMenuOpen)}

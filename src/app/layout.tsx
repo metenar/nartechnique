@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar/Navbar";
 import { Footer } from "@/components/Footer/Footer";
+import { StickyCallBar } from "@/components/StickyCallBar/StickyCallBar";
 import { AnalyticsTracker } from "@/components/AnalyticsTracker/AnalyticsTracker";
 
 const inter = Inter({
@@ -96,6 +97,7 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
+        <StickyCallBar />
       </body>
     </html>
   );

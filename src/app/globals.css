@@ -84,3 +84,10 @@ a:hover {
 button {
   font-family: var(--font-primary);
 }
+
+/* Room for the fixed mobile Call/Text bar so it never covers page content */
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(3.75rem + env(safe-area-inset-bottom));
+  }
+}

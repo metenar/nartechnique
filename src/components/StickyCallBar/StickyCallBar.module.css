@@ -1,0 +1,41 @@
+/* Sticky Call/Text bar — mobile only, shown on every page via root layout */
+.bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .bar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .half {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.2;
+    padding: 0.95rem 0.5rem calc(0.95rem + env(safe-area-inset-bottom));
+  }
+
+  .call {
+    background-color: var(--color-secondary);
+  }
+
+  .text {
+    background-color: var(--color-primary);
+  }
+
+  .half:hover {
+    color: #fff;
+  }
+}

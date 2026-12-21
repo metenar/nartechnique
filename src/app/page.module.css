@@ -305,23 +305,6 @@
   flex-wrap: wrap;
 }
 
-/* Sticky Call Button (Mobile) */
-.stickyMobileCall {
-  display: none;
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background-color: var(--color-secondary);
-  color: #fff;
-  text-align: center;
-  padding: 1rem;
-  font-weight: 700;
-  font-size: 1.125rem;
-  z-index: 1000;
-  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
-}
-
 @media (max-width: 768px) {
   .hero {
     flex-direction: column;
@@ -347,14 +330,5 @@
 
   .serviceAreaContent {
     flex-direction: column;
-  }
-
-  .stickyMobileCall {
-    display: block;
-  }
-
-  .footer {
-    padding-bottom: 5rem;
-    /* Space for sticky button */
   }
 }
