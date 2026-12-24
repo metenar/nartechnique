@@ -1,4 +1,11 @@
 import { MetadataRoute } from 'next';
+import { cities } from '@/data/cityPages';
+
+const serviceSlugPart: Record<string, string> = {
+  appliance: 'appliance-installation', water: 'water-filter-installation',
+  faucet: 'faucet-replacement', tv: 'tv-mounting', light: 'light-fixture-installation',
+  disposal: 'garbage-disposal-installation', art: 'art-installation', furniture: 'furniture-assembly',
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.nartechnique.com';
@@ -42,5 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     ...serviceUrls,
+    ...cities.flatMap((city) => [
+      { url: `${baseUrl}/areas/${city.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 },
+      ...city.combos.map((combo) => ({
+        url: `${baseUrl}/areas/${serviceSlugPart[combo.service]}-${city.slug}`,
+        lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8,
+      })),
+    ]),
   ];
 }
