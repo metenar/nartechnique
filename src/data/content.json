@@ -1,6 +1,21 @@
 {
   "gallery": [
     {
+      "id": "art-jersey",
+      "src": "/art-installation-framed-jersey.jpg",
+      "alt": "Art installation in the Bay Area"
+    },
+    {
+      "id": "cooktop",
+      "src": "/cooktop-installation.jpg",
+      "alt": "Cooktop installation on the Peninsula"
+    },
+    {
+      "id": "fitness-assembly",
+      "src": "/fitness-equipment-assembly.jpg",
+      "alt": "Fitness equipment assembly in the Bay Area"
+    },
+    {
       "id": "1",
       "src": "/clean_tv_mount.png",
       "alt": "TV mounting on the Peninsula"
