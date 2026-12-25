@@ -187,6 +187,54 @@ export const cities: CityInfo[] = [
     ],
     nearby: ['san-jose', 'fremont', 'san-carlos'],
   },
+  {
+    slug: 'san-mateo', name: 'San Mateo',
+    intro: 'San Mateo is the other half of our home turf — most of our service pages carry its name for a reason. Dishwashers and disposals in Baywood and Aragon, RO systems in Laurelwood and Beresford, TV mounting and fixtures in the condos around Hillsdale and downtown. If you are in San Mateo, you are never far from our next job.',
+    neighborhoods: ['Baywood', 'Aragon', 'Beresford', 'Laurelwood', 'Hillsdale', 'Hayward Park', 'Shoreview', 'San Mateo Village'],
+    housingNote: 'San Mateo housing spans 1920s–40s homes near downtown and Baywood — plaster walls, older under-sink plumbing, hardwood floors worth protecting — through Eichlers in the Highlands to newer condos with HOA rules. We check shut-off valves and supply lines on every kitchen job and plan building access before we arrive, so the work finishes in one visit.',
+    faqs: [
+      { q: 'Are you local to San Mateo?', a: 'Yes — Nar Technique is based in neighboring Burlingame and works in San Mateo constantly, which means fast scheduling and no travel surcharge. Text photos of the job to (650) 740-9472 for a firm price.' },
+      { q: 'Can you combine several small jobs in one visit?', a: 'Yes, and it usually saves you money: a faucet plus a disposal, a filter plus a shut-off valve, a fixture plus a dimmer. List everything in your first text and we will price the bundle.' },
+    ],
+    combos: [],
+    nearby: ['burlingame', 'foster-city', 'belmont'],
+  },
+  {
+    slug: 'foster-city', name: 'Foster City',
+    intro: 'Foster City is five minutes from our Burlingame base across the lagoon, and its planned neighborhoods make for straightforward, satisfying work: RO systems and faucets in Edgewater and Beach Park kitchens, laundry pairs in Shell and Marlin, TV mounting and fixtures in the townhomes and condos along the water.',
+    neighborhoods: ['Edgewater', 'Beach Park', 'Shell', 'Marlin', 'Dolphin', 'Harbor'],
+    housingNote: 'Foster City was built from the 1960s on, so the housing is more uniform than the older Peninsula towns — but much of it is townhomes and condos with HOA rules on work hours and parking, and original under-sink plumbing that is now at replacement age. Tell us the building rules when you book and we will schedule inside them.',
+    faqs: [
+      { q: 'Do you charge extra to come to Foster City?', a: 'No travel surcharge — Foster City is one of the closest cities to our Burlingame base. The starting prices on this page are the same prices we quote everywhere.' },
+      { q: 'Can you work in Foster City townhomes and condos?', a: 'Yes, regularly. Send the HOA work hours and any parking or elevator rules with your first text to (650) 740-9472 and we will plan around them.' },
+    ],
+    combos: [],
+    nearby: ['san-mateo', 'belmont', 'burlingame'],
+  },
+  {
+    slug: 'redwood-city', name: 'Redwood City',
+    intro: 'Redwood City keeps us busy from the hills to the bay: appliance and faucet work in Roosevelt and Friendly Acres, RO systems in Redwood Shores, fixtures and art in Emerald Hills and Farm Hill homes with views worth framing. It is a regular stop on our Peninsula loop, not a special trip.',
+    neighborhoods: ['Emerald Hills', 'Farm Hill', 'Redwood Shores', 'Roosevelt', 'Friendly Acres', 'Woodside Plaza', 'Centennial', 'Stambaugh-Heller'],
+    housingNote: 'Redwood City mixes older homes near downtown — original plumbing, plaster in places — with hillside houses that have stairs and steep driveways, and the planned streets of Redwood Shores. For appliance work, tell us about access when you book; for kitchen work, a photo under the sink tells us the valve and countertop situation before we arrive.',
+    faqs: [
+      { q: 'How fast can you get to Redwood City?', a: 'We are in Redwood City and San Carlos most weeks, so same-week appointments are common. Text photos of the job to (650) 740-9472 for a firm price and the next open slot.' },
+      { q: 'Do you install water filter and RO systems in Redwood City?', a: 'Yes — under-sink RO and inline systems start at $190, or $220 if the countertop needs a new faucet hole drilled. A photo of your sink area settles which price applies.' },
+    ],
+    combos: [],
+    nearby: ['san-carlos', 'belmont', 'palo-alto'],
+  },
+  {
+    slug: 'palo-alto', name: 'Palo Alto',
+    intro: 'Palo Alto homes reward careful work: art and mirrors in Professorville and Crescent Park, fixtures in College Terrace and Old Palo Alto, appliance and faucet installs in Midtown and Barron Park. We bring the same standard as everywhere — measured twice, drilled once, left clean.',
+    neighborhoods: ['Professorville', 'Old Palo Alto', 'Crescent Park', 'College Terrace', 'Barron Park', 'Midtown', 'Charleston Meadows', 'Green Acres'],
+    housingNote: 'Palo Alto housing ranges from pre-war homes with plaster walls to Eichlers in Green Acres and Greenmeadow — post-and-beam construction where fixture and TV placement has to respect the structure, and radiant-heat slabs you never drill into. We confirm placement with you before anything is mounted, and for fixtures we ask the ceiling height first: our ladder reaches 10 ft.',
+    faqs: [
+      { q: 'Can you hang art and mirrors in older Palo Alto homes?', a: 'Yes — heavy mirrors, oversized art and gallery walls are a specialty, on plaster or drywall. We match hardware to the wall, confirm exact placement with you, and hang level the first time. Art installation starts at $90/hr.' },
+      { q: 'Do you charge travel fees to Palo Alto?', a: 'No travel surcharge. Starting prices are the same as in Burlingame and San Mateo; the final price depends on the job, not the zip code. Text photos to (650) 740-9472 for a firm quote.' },
+    ],
+    combos: [],
+    nearby: ['redwood-city', 'sunnyvale', 'san-jose'],
+  },
 ];
 
 export const cityBySlug = Object.fromEntries(cities.map((c) => [c.slug, c]));

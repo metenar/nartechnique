@@ -32,16 +32,16 @@ export const Footer = () => {
         <div className={styles.column}>
           <h3>Service Areas</h3>
           <ul className={styles.multiColumnLinks}>
-            <li>San Mateo</li>
+            <li><Link href="/areas/san-mateo">San Mateo</Link></li>
             <li><Link href="/areas/san-jose">San Jose</Link></li>
             <li><Link href="/areas/sunnyvale">Sunnyvale</Link></li>
             <li><Link href="/areas/hillsborough">Hillsborough</Link></li>
-            <li>Foster City</li>
+            <li><Link href="/areas/foster-city">Foster City</Link></li>
             <li><Link href="/areas/burlingame">Burlingame</Link></li>
             <li><Link href="/areas/belmont">Belmont</Link></li>
-            <li>Redwood City</li>
+            <li><Link href="/areas/redwood-city">Redwood City</Link></li>
             <li><Link href="/areas/san-carlos">San Carlos</Link></li>
-            <li>Palo Alto</li>
+            <li><Link href="/areas/palo-alto">Palo Alto</Link></li>
             <li><Link href="/areas/fremont">Fremont</Link></li>
             <li>Newark</li>
             <li>Hayward</li>
