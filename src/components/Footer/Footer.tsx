@@ -55,6 +55,8 @@ export const Footer = () => {
       </div>
       <div className={styles.bottom}>
         &copy; {new Date().getFullYear()} Nar Technique. All rights reserved.
+        {' · '}
+        <Link href="/admin" className={styles.adminLink}>Admin</Link>
       </div>
     </footer>
   );

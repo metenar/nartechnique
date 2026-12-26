@@ -87,3 +87,12 @@
   color: #a0a0a0;
   font-size: 0.875rem;
 }
+
+.adminLink {
+  color: #a0a0a0;
+  transition: color var(--transition-fast);
+}
+
+.adminLink:hover {
+  color: var(--color-secondary-light);
+}
