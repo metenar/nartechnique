@@ -17,8 +17,8 @@ const startingPrices: Record<string, string> = {
   'toilet-installation-san-mateo': 'Toilet installation starts at $230',
   'appliance-installation-san-mateo': 'Appliance installation starts at $190',
   'appliance-installation-burlingame': 'Appliance installation starts at $190',
-  'furniture-assembly-san-mateo': 'Furniture assembly from $80/hr',
-  'art-installation-san-mateo': 'Art & mirror installation from $90/hr',
+  'furniture-assembly-san-mateo': 'Furniture assembly from $100/hr',
+  'art-installation-san-mateo': 'Art & mirror installation from $100/hr',
   'water-treatment-installation-san-mateo': 'Water filter installation starts at $190',
   'window-ac-installation-san-mateo': 'Window AC installation starts at $230',
 };
@@ -176,7 +176,7 @@ const servicePages: Record<string, { title: string, description: string, content
     faqs: [
       { q: 'Do you anchor furniture to the wall?', a: 'Yes, for safety, especially with children in the home, we highly recommend and provide wall anchoring for dressers and bookshelves.' },
       { q: 'Do you clean up the packaging?', a: 'We break down all cardboard boxes and organize the trash, leaving your space clean.' },
-      { q: 'How much does furniture assembly cost?', a: 'Furniture assembly starts at $80/hour. Contact us for an estimate based on the pieces you need assembled.' }
+      { q: 'How much does furniture assembly cost?', a: 'Furniture assembly starts at $100/hour. Contact us for an estimate based on the pieces you need assembled.' }
 
     ]
   },
@@ -187,7 +187,7 @@ const servicePages: Record<string, { title: string, description: string, content
     faqs: [
       { q: 'Can you hang heavy mirrors on drywall?', a: 'Yes, we use specialized heavy-duty anchors designed specifically to hold substantial weight safely in drywall, even without a stud.' },
       { q: 'Do you design gallery walls?', a: 'While we don\'t provide interior design services, if you lay out the arrangement you want, we will measure, level, and hang them perfectly to your specifications.' },
-      { q: 'How much does art installation cost?', a: 'Art installation starts at $90 per hour, final price depends on size, weight, and wall type.'}
+      { q: 'How much does art installation cost?', a: 'Art installation starts at $100 per hour, final price depends on size, weight, and wall type.'}
     ],
     recommended: {
       tiers: [

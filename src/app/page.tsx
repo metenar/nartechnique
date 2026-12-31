@@ -112,14 +112,14 @@ export default async function Home() {
             description="Fast and correct assembly for IKEA, Wayfair, and custom furniture pieces."
             icon="🪑"
             href="/services/furniture-assembly-san-mateo"
-            price="From $80/hr"
+            price="From $100/hr"
           />
           <ServiceCard
             title="Art & Mirror Installation"
             description="Professional picture hanging, heavy mirror mounting, and perfectly leveled gallery walls."
             icon="🖼️"
             href="/services/art-installation-san-mateo"
-            price="From $90/hr"
+            price="From $100/hr"
           />
           <ServiceCard
             title="Smart Home Setup"

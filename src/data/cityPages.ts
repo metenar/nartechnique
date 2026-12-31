@@ -42,12 +42,12 @@ export const services: Record<string, ServiceInfo> = {
     existingSlug: 'garbage-disposal-installation-san-mateo',
   },
   art: {
-    key: 'art', name: 'Art & Mirror Installation', price: 'From $90/hr',
+    key: 'art', name: 'Art & Mirror Installation', price: 'From $100/hr',
     detail: 'Heavy mirrors, oversized art and gallery walls hung level and secure, with hardware matched to your wall type — studs where possible, rated anchors where not.',
     existingSlug: 'art-installation-san-mateo',
   },
   furniture: {
-    key: 'furniture', name: 'Furniture Assembly', price: 'From $80/hr',
+    key: 'furniture', name: 'Furniture Assembly', price: 'From $100/hr',
     detail: 'IKEA, Wayfair and flat-pack furniture assembled correctly and sturdily, with wall anchoring for dressers and bookshelves where kids are in the home.',
     existingSlug: 'furniture-assembly-san-mateo',
   },
@@ -229,7 +229,7 @@ export const cities: CityInfo[] = [
     neighborhoods: ['Professorville', 'Old Palo Alto', 'Crescent Park', 'College Terrace', 'Barron Park', 'Midtown', 'Charleston Meadows', 'Green Acres'],
     housingNote: 'Palo Alto housing ranges from pre-war homes with plaster walls to Eichlers in Green Acres and Greenmeadow — post-and-beam construction where fixture and TV placement has to respect the structure, and radiant-heat slabs you never drill into. We confirm placement with you before anything is mounted, and for fixtures we ask the ceiling height first: our ladder reaches 10 ft.',
     faqs: [
-      { q: 'Can you hang art and mirrors in older Palo Alto homes?', a: 'Yes — heavy mirrors, oversized art and gallery walls are a specialty, on plaster or drywall. We match hardware to the wall, confirm exact placement with you, and hang level the first time. Art installation starts at $90/hr.' },
+      { q: 'Can you hang art and mirrors in older Palo Alto homes?', a: 'Yes — heavy mirrors, oversized art and gallery walls are a specialty, on plaster or drywall. We match hardware to the wall, confirm exact placement with you, and hang level the first time. Art installation starts at $100/hr.' },
       { q: 'Do you charge travel fees to Palo Alto?', a: 'No travel surcharge. Starting prices are the same as in Burlingame and San Mateo; the final price depends on the job, not the zip code. Text photos to (650) 740-9472 for a firm quote.' },
     ],
     combos: [],
